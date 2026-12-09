@@ -10,3 +10,13 @@ langchain_text_splitters
 langchain_huggingface
 langchain_chroma
 sentence_transformers
+
+langchain 
+langchain-openai 
+langchain-chroma 
+langchain-huggingface
+langchain-community 
+pypdf 
+sentence-transformers 
+gradio 
+python-dotenv
