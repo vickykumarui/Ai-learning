@@ -34,3 +34,17 @@ docker exec -it ... bash
 docker stop / rm
 stop = pause the delivery (container still exists, restartable). rm = remove the stopped container entirely. The image is untouched — you can always run a fresh one.
 docker exec is the moment it clicks: you are standing inside a tiny, separate Linux world living inside your Mac.
+
+
+cp .env.example .env         # then put your REAL key inside .env
+
+docker compose up -d --build
+
+docker compose ps -a
+docker compose logs app
+
+docker compose exec app python ingest.py
+
+curl.exe -X POST http://localhost:8000/ask `
+  -H "Content-Type: application/json" `
+  -d '{"query": "What is Docker?"}'
