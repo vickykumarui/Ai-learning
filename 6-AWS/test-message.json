@@ -1,0 +1,15 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "text": "Hello Claude"
+        }
+      ]
+    }
+  ],
+  "inferenceConfig": {
+    "maxTokens": 100
+  }
+}
